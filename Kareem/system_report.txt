@@ -1,0 +1,281 @@
+========== SYSTEM INFORMATION REPORT ==========
+
+--- Current User ---
+vboxuser
+
+--- Current Date and Time ---
+Mon Dec 14 08:55:37 AM UTC 2026
+
+--- Hostname ---
+Ubuntu
+
+--- Current Directory ---
+/home/vboxuser/Desktop/os_projects/OS_project_2026/Youssef
+
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           680M  2.1M  678M   1% /run
+/dev/sda2        25G  7.3G   16G  32% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           340M   96K  340M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/vboxuser/Ubuntu 26.04.1 LTS amd64
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.1Gi       254Mi        89Mi       1.2Gi       1.2Gi
+Swap:             0B          0B          0B
+
+--- Running Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.4  25800 16780 ?        Ss   08:44   0:02 /usr/lib/systemd/systemd --switched-root --system --deserialize=55
+root           2  0.0  0.0      0     0 ?        S    08:44   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    08:44   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/0:0-cgroup_release]
+root          10  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/0:0H-kblockd]
+root          12  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u16:0-ipv6_addrconf]
+root          13  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/0]
+root          15  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_preempt]
+root          16  0.0  0.0      0     0 ?        S    08:44   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          17  0.0  0.0      0     0 ?        S    08:44   0:00 [rcu_exp_gp_kthread_worker]
+root          18  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    08:44   0:00 [kprobe-optimizer]
+root          20  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/0]
+root          21  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/0]
+root          22  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/1]
+root          23  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/1]
+root          24  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/1]
+root          25  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/1]
+root          26  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/1:0-events]
+root          27  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/1:0H-kblockd]
+root          28  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/2]
+root          29  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/2]
+root          30  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/2]
+root          31  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/2]
+root          32  0.1  0.0      0     0 ?        I    08:44   0:00 [kworker/2:0-events]
+root          33  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/2:0H-kblockd]
+root          34  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/3]
+root          35  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/3]
+root          36  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/3]
+root          37  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/3]
+root          39  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/3:0H-kblockd]
+root          40  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u17:0-events_unbound]
+root          41  0.1  0.0      0     0 ?        I    08:44   0:00 [kworker/u18:0-events_power_efficient]
+root          43  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u20:0-events_unbound]
+root          44  0.0  0.0      0     0 ?        S    08:44   0:00 [kdevtmpfs]
+root          45  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-inet_frag_wq]
+root          46  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_tasks_kthread]
+root          47  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_tasks_rude_kthread]
+root          48  0.0  0.0      0     0 ?        S    08:44   0:00 [kauditd]
+root          49  0.0  0.0      0     0 ?        S    08:44   0:00 [khungtaskd]
+root          50  0.0  0.0      0     0 ?        S    08:44   0:00 [oom_reaper]
+root          52  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-writeback]
+root          53  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u17:2-events_unbound]
+root          54  0.0  0.0      0     0 ?        S    08:44   0:00 [kcompactd0]
+root          55  0.0  0.0      0     0 ?        SN   08:44   0:00 [ksmd]
+root          56  0.0  0.0      0     0 ?        SN   08:44   0:00 [khugepaged]
+root          57  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kblockd]
+root          58  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-blkcg_punt_bio]
+root          59  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kintegrityd]
+root          60  0.0  0.0      0     0 ?        S    08:44   0:00 [irq/9-acpi]
+root          61  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/2:1-events]
+root          62  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-tpm_dev_wq]
+root          63  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ata_sff]
+root          64  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-md_bitmap]
+root          65  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-md_llbitmap_io]
+root          66  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-md_llbitmap_unplug]
+root          67  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-edac-poller]
+root          68  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-devfreq_wq]
+root          69  0.0  0.0      0     0 ?        S    08:44   0:00 [watchdogd]
+root          71  0.1  0.0      0     0 ?        I    08:44   0:00 [kworker/u19:1-flush-8:0]
+root          72  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-quota_events_unbound]
+root          73  0.1  0.0      0     0 ?        S    08:44   0:00 [kswapd0]
+root          74  0.0  0.0      0     0 ?        S    08:44   0:00 [ecryptfs-kthread]
+root          75  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kthrotld]
+root          76  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-acpi_thermal_pm]
+root          77  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_0]
+root          78  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_tmf_0]
+root          79  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_1]
+root          80  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_tmf_1]
+root          81  0.1  0.0      0     0 ?        I    08:44   0:01 [kworker/u17:3-events_unbound]
+root          83  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/1:1-cgroup_free]
+root          84  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-mld]
+root          85  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ipv6_addrconf]
+root          86  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u16:1-ipv6_addrconf]
+root          87  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kstrp]
+root          89  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u21:0]
+root          91  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u22:0]
+root          93  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u23:0]
+root          94  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u24:0-ttm]
+root          95  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u25:0]
+root         106  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-charger_manager]
+root         107  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/0:2-events]
+root         298  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/3:1H-kblockd]
+root         299  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_2]
+root         300  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_tmf_2]
+root         301  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u18:2-events_unbound]
+root         314  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/1:1H-kblockd]
+root         319  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/0:1H-kblockd]
+root         322  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/3:2-mm_percpu_wq]
+root         323  0.0  0.0      0     0 ?        S    08:44   0:00 [jbd2/sda2-8]
+root         324  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ext4-rsv-conversion]
+root         342  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/2:1H-kblockd]
+root         380  0.0  0.4  50812 17264 ?        S<s  08:44   0:00 /usr/lib/systemd/systemd-journald
+systemd+     425  0.0  0.2  16812  7764 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-oomd
+systemd+     426  0.0  0.4  22816 14684 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-resolved
+root         433  0.0  0.4  41376 14144 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-udevd
+root         434  0.0  0.0      0     0 ?        S    08:44   0:00 [psimon]
+root         479  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u18:3-events_unbound]
+root         494  0.0  0.0      0     0 ?        S    08:44   0:00 [irq/18-vmwgfx]
+root         497  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ttm]
+root         642  0.1  0.0      0     0 ?        I    08:44   0:00 [kworker/u20:4-events_unbound]
+root         658  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u20:5-events_unbound]
+avahi       1107  0.0  0.1   6752  4788 ?        Ss   08:44   0:00 avahi-daemon: running [Ubuntu.local]
+root        1111  0.0  0.0   2888  2008 ?        Ss   08:44   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+message+    1112  0.0  0.2  11992  8692 ?        Ss   08:44   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root        1135  0.0  0.6  49452 24252 ?        Ss   08:44   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+polkitd     1137  0.0  0.3 389172 12068 ?        Ssl  08:44   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root        1149  0.1  0.8 1959884 28112 ?       Ssl  08:44   0:00 /usr/lib/snapd/snapd
+root        1157  0.0  0.2 312120  8572 ?        Ssl  08:44   0:00 /usr/libexec/accounts-daemon
+root        1167  0.0  0.0   9660  3380 ?        Ss   08:44   0:00 /usr/sbin/cron -f -P
+root        1170  0.0  0.2 310604  7720 ?        Ssl  08:44   0:00 /usr/libexec/switcheroo-control
+root        1177  0.0  0.2  18620  9660 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-logind
+root        1181  0.0  0.4 543900 14460 ?        Ssl  08:44   0:00 /usr/libexec/udisks2/udisksd
+syslog      1222  0.0  0.1 220604  5768 ?        Ssl  08:44   0:00 /usr/sbin/rsyslogd -n -iNONE
+avahi       1231  0.0  0.0   6568  1628 ?        S    08:44   0:00 avahi-daemon: chroot helper
+root        1264  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u19:3-writeback]
+_chrony     1279  0.0  0.1  20560  6372 ?        S    08:44   0:00 /usr/sbin/chronyd -n -F 1
+root        1307  0.0  0.5 339120 20740 ?        Ssl  08:44   0:00 /usr/sbin/NetworkManager --no-daemon
+_chrony     1315  0.0  0.0  12120  3388 ?        S    08:44   0:00 /usr/sbin/chronyd -n -F 1
+root        1324  0.0  0.1  17976  5428 ?        Ss   08:44   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root        1372  0.0  0.2 391604  9920 ?        Ssl  08:44   0:00 /usr/sbin/ModemManager
+root        1465  0.0  0.3  32088 12980 ?        Ss   08:44   0:00 /usr/sbin/cupsd -l
+root        1471  0.0  0.6 128724 24084 ?        Ssl  08:44   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+lp          1502  0.0  0.2  15436  7416 ?        S    08:44   0:00 /usr/lib/cups/notifier/dbus dbus://
+lp          1503  0.0  0.2  15436  7268 ?        S    08:44   0:00 /usr/lib/cups/notifier/dbus dbus://
+lp          1504  0.0  0.2  15436  7376 ?        S    08:44   0:00 /usr/lib/cups/notifier/dbus dbus://
+lp          1506  0.0  0.2  15436  7444 ?        S    08:44   0:00 /usr/lib/cups/notifier/dbus dbus://
+root        1523  0.0  0.3 387188 10596 ?        Ssl  08:44   0:00 /usr/sbin/gdm3
+root        1557  0.0  0.0      0     0 ?        S    08:44   0:00 [psimon]
+rtkit       1637  0.0  0.1  21872  3676 ?        SNsl 08:44   0:00 /usr/libexec/rtkit-daemon
+cups-br+    1781  0.0  0.5 207568 19384 ?        Ssl  08:44   0:00 /usr/sbin/cups-browsed
+root        1783  0.0  0.2 311816  7772 ?        Ssl  08:44   0:00 /usr/libexec/power-profiles-daemon
+colord      1831  0.0  0.4 320076 15612 ?        Ssl  08:44   0:00 /usr/libexec/colord
+root        1862  0.0  0.3 321368 11352 ?        Ssl  08:44   0:00 /usr/libexec/upowerd
+geoclue     2267  0.0  0.7 760196 24768 ?        Ssl  08:44   0:00 /usr/libexec/geoclue
+root        2395  0.0  0.3 175476 10896 ?        Sl   08:44   0:00 gdm-session-worker [pam/gdm-password]
+vboxuser    2477  0.0  0.4  24096 15252 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd --user
+vboxuser    2482  0.0  0.1  23460  4196 ?        S    08:44   0:00 (sd-pam)
+vboxuser    2514  0.1  0.1  10116  6808 ?        Ss   08:44   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+vboxuser    2515  0.0  0.3 108168 12468 ?        S<sl 08:44   0:00 /usr/bin/pipewire
+vboxuser    2519  0.0  0.2 185844  9852 ?        SLsl 08:44   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+vboxuser    2520  0.0  0.1   7560  3992 ?        Ss   08:44   0:00 /usr/bin/mpris-proxy
+vboxuser    2523  0.0  0.5 564044 19152 ?        S<sl 08:44   0:00 /usr/bin/wireplumber
+vboxuser    2524  0.0  0.1  87412  4416 ?        Ssl  08:44   0:00 /usr/bin/pipewire -c filter-chain.conf
+vboxuser    2525  0.0  0.3 180864 12516 ?        S<sl 08:44   0:00 /usr/bin/pipewire-pulse
+vboxuser    2566  0.0  0.1 170796  6764 tty2     Ssl+ 08:44   0:00 /usr/libexec/gdm-wayland-session /usr/bin/gnome-session --session=ubuntu
+vboxuser    2597  0.0  0.2 175212  7784 tty2     Sl+  08:44   0:00 /usr/libexec/gnome-session-init-worker ubuntu
+vboxuser    2636  0.0  0.2 689692  7540 ?        Ssl  08:44   0:00 /usr/libexec/xdg-document-portal
+vboxuser    2663  0.0  0.1 309964  6824 ?        Ssl  08:44   0:00 /usr/libexec/xdg-permission-store
+root        2698  0.0  0.0   2792  2264 ?        Ss   08:44   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+vboxuser    2771  0.0  0.2  97560  7328 ?        Ssl  08:44   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+vboxuser    2776  0.0  0.1  89808  5896 ?        Ssl  08:44   0:00 /usr/libexec/gnome-session-ctl --monitor
+vboxuser    2777  0.0  0.1  10488  6620 ?        Ss   08:44   0:00 /usr/bin/ssh-agent -D
+vboxuser    2785  0.0  0.2 315552  8540 ?        Ssl  08:44   0:00 /usr/libexec/gvfsd
+vboxuser    2803  0.0  0.2 400972  7844 ?        Sl   08:44   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+vboxuser    2809  0.0  0.2 615868  9744 ?        Ssl  08:44   0:00 /usr/libexec/gnome-session-service --session=ubuntu
+vboxuser    2830  7.9  9.6 5133432 337016 ?      Ssl  08:44   0:52 /usr/bin/gnome-shell --mode=ubuntu
+vboxuser    2904  0.0  0.2 381076  7740 ?        Ssl  08:44   0:00 /usr/libexec/at-spi-bus-launcher
+vboxuser    2911  0.0  0.1   8624  5092 ?        S    08:44   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+vboxuser    2913  0.0  0.2 168688  7216 ?        Sl   08:44   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+vboxuser    2929  0.0  0.5 658620 17556 ?        Sl   08:44   0:00 /usr/libexec/gnome-shell-calendar-server
+vboxuser    2937  0.0  0.4 2730988 16200 ?       Sl   08:44   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+vboxuser    2948  0.0  0.3 388136 11556 ?        Ssl  08:44   0:00 /usr/bin/ibus-daemon --panel disable
+vboxuser    2949  0.0  0.2 256344  8188 ?        Ssl  08:44   0:00 /usr/libexec/gsd-a11y-settings
+vboxuser    2950  0.0  0.2 393444  8848 ?        Ssl  08:44   0:00 /usr/libexec/gsd-color
+vboxuser    2951  0.0  0.2 262712 10312 ?        Ssl  08:44   0:00 /usr/libexec/gsd-datetime
+vboxuser    2955  0.0  0.2 393320  9004 ?        Ssl  08:44   0:00 /usr/libexec/gsd-housekeeping
+vboxuser    2958  0.0  0.2 385676  7472 ?        Ssl  08:44   0:00 /usr/libexec/gsd-keyboard
+vboxuser    2959  0.0  0.3 628032 11284 ?        Ssl  08:44   0:00 /usr/libexec/gsd-media-keys
+vboxuser    2965  0.0  0.2 469744  9704 ?        Ssl  08:44   0:00 /usr/libexec/gsd-power
+vboxuser    2966  0.0  0.3 330172 12600 ?        Ssl  08:44   0:00 /usr/libexec/gsd-print-notifications
+vboxuser    2970  0.0  0.2 459524  7720 ?        Ssl  08:44   0:00 /usr/libexec/gsd-rfkill
+vboxuser    2971  0.0  0.2 172432  7056 ?        Ssl  08:44   0:00 /usr/libexec/gsd-screensaver-proxy
+vboxuser    2972  0.0  0.3 469940 10888 ?        Ssl  08:44   0:00 /usr/libexec/gsd-sharing
+vboxuser    2973  0.0  0.2 388252  8600 ?        Ssl  08:44   0:00 /usr/libexec/gsd-smartcard
+vboxuser    2975  0.0  0.2 257492  8828 ?        Ssl  08:44   0:00 /usr/libexec/gsd-sound
+vboxuser    2983  0.0  0.2 540292  8136 ?        Ssl  08:44   0:00 /usr/libexec/gsd-usb-protection
+vboxuser    2985  0.0  0.2 392960  9608 ?        Ssl  08:44   0:00 /usr/libexec/gsd-wwan
+vboxuser    2992  0.0  1.0 692708 35932 ?        Ssl  08:44   0:00 /usr/libexec/evolution-source-registry
+vboxuser    3017  0.0  0.5 645868 19500 ?        Sl   08:44   0:00 /usr/bin/update-notifier
+vboxuser    3022  0.0  1.2 842852 44280 ?        Sl   08:44   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+vboxuser    3050  0.0  0.2 312176  8448 ?        Sl   08:44   0:00 /usr/libexec/gsd-disk-utility-notify
+vboxuser    3109  0.0  0.3 402084 11352 ?        Sl   08:44   0:00 /usr/libexec/gsd-printer
+vboxuser    3140  0.0  0.4 2665388 15768 ?       Sl   08:44   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+vboxuser    3142  0.0  0.2 171780  7788 ?        Sl   08:44   0:00 /usr/libexec/ibus-memconf
+vboxuser    3143  0.2  0.7 502380 24672 ?        Sl   08:44   0:01 /usr/libexec/ibus-extension-gtk3
+vboxuser    3146  0.0  0.2 311100  7952 ?        Sl   08:44   0:00 /usr/libexec/ibus-portal
+vboxuser    3147  0.0  0.3 463344 11572 ?        Ssl  08:44   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+vboxuser    3157  0.0  0.8 731992 28032 ?        SNsl 08:44   0:00 /usr/libexec/localsearch-3
+vboxuser    3164  0.0  0.5 631732 19124 ?        Ssl  08:44   0:00 /usr/libexec/xdg-desktop-portal
+vboxuser    3207  0.0  0.2 311448  7676 ?        Ssl  08:44   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+vboxuser    3221  0.0  0.5 469416 20352 ?        Sl   08:44   0:00 /usr/libexec/goa-daemon
+vboxuser    3225  0.0  0.7 616928 26792 ?        Ssl  08:44   0:00 /usr/libexec/xdg-desktop-portal-gnome
+vboxuser    3227  0.0  0.2 392488  9600 ?        Ssl  08:44   0:00 /usr/libexec/gvfs-afc-volume-monitor
+vboxuser    3234  0.0  0.2 472472  9928 ?        Sl   08:44   0:00 /usr/libexec/goa-identity-service
+vboxuser    3250  0.0  0.2 310432  7272 ?        Ssl  08:44   0:00 /usr/libexec/gvfs-goa-volume-monitor
+vboxuser    3253  0.0  0.6 895956 23112 ?        Ssl  08:44   0:00 /usr/libexec/evolution-calendar-factory
+vboxuser    3260  0.0  0.2 310480  7428 ?        Ssl  08:44   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+vboxuser    3276  0.0  0.7 828496 27804 ?        Ssl  08:44   0:00 /usr/libexec/evolution-addressbook-factory
+vboxuser    3353  0.0  0.2 171776  8092 ?        Sl   08:44   0:00 /usr/libexec/ibus-engine-simple
+vboxuser    3356  0.1  1.7 3675224 60144 ?       Sl   08:44   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+vboxuser    3426  0.0  0.2 171464  7452 ?        Ssl  08:44   0:00 /usr/libexec/gvfsd-metadata
+root        3505  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u24:1]
+vboxuser    3507  0.0  0.1 165340  6696 ?        Ssl  08:44   0:00 /usr/libexec/dconf-service
+vboxuser    3548  0.0  0.3 1004216 11364 ?       Sl   08:44   0:00 /usr/libexec/gvfsd-trash --spawner :1.21 /org/gtk/gvfs/exec_spaw/0
+vboxuser    3621  0.0  0.5 494776 17436 ?        Ssl  08:44   0:00 /usr/libexec/xdg-desktop-portal-gtk
+vboxuser    3723  0.0  0.0 303928  2312 ?        Ssl  08:44   0:00 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+vboxuser    3807  0.0  0.2 440020 10132 ?        Sl   08:44   0:00 /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+vboxuser    3871  0.0  0.4 212360 15484 ?        S    08:44   0:00 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.P0I2Z3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients -enable-ei-portal
+vboxuser    3876  0.0  0.2 253884 10260 ?        Ssl  08:44   0:00 /usr/libexec/gsd-xsettings
+vboxuser    3883  0.0  1.2 1425216 43016 ?       Sl   08:44   0:00 /usr/libexec/mutter-x11-frames
+vboxuser    3923  0.0  0.4 374024 15552 ?        Sl   08:44   0:00 /usr/libexec/ibus-x11
+vboxuser    4012  0.0  0.2 389628  9068 ?        Sl   08:44   0:00 /usr/libexec/gvfsd-recent --spawner :1.21 /org/gtk/gvfs/exec_spaw/1
+vboxuser    4013  0.0  0.2 389868  8860 ?        Sl   08:44   0:00 /usr/libexec/gvfsd-network --spawner :1.21 /org/gtk/gvfs/exec_spaw/2
+vboxuser    4024  0.0  0.2 390880  9236 ?        Sl   08:44   0:00 /usr/libexec/gvfsd-dnssd --spawner :1.21 /org/gtk/gvfs/exec_spaw/3
+vboxuser    4030  0.0  0.2 389296  8796 ?        Sl   08:44   0:00 /usr/libexec/gvfsd-wsdd --spawner :1.21 /org/gtk/gvfs/exec_spaw/4
+vboxuser    4035  0.0  0.8  46404 30612 ?        S    08:44   0:00 python3 /usr/bin/wsdd --no-host --discovery --listen /run/user/1000/gvfsd/wsdd
+uuidd       4036  0.0  0.0  10704  3392 ?        Ss   08:44   0:00 /usr/sbin/uuidd --socket-activation --cont-clock
+root        4042  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u19:4-events_unbound]
+vboxuser    4354  8.6 16.9 12129152 588304 ?     Sl   08:49   0:31 /snap/firefox/8763/usr/lib/firefox/firefox
+vboxuser    4461  0.0  0.0 149412  1664 ?        Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/crashhelper 4354 9 /tmp/ 11 20260814105733
+vboxuser    4543  0.0  0.7 462584 25528 ?        S    08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {ffe19da0-6725-4dc5-a4d2-b6129be8ec10} -parentPid 4354 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 1 forkserver
+vboxuser    4546  0.0  1.1 474732 38300 ?        Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -parentBuildID 20260814105733 -prefsHandle 0:38706 -prefMapHandle 1:294104 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {f9af3790-8c40-45de-a29e-d7e62dd85886} -parentPid 4354 -crashHelperPid 4461 -crashHelper 5 -crashReporter 6 -appDir /snap/firefox/8763/usr/lib/firefox/browser 2 socket
+vboxuser    4577  0.5  4.8 2734380 170180 ?      Sl   08:49   0:01 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:38793 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {0ddbd92e-40b6-4960-8003-698924f01c80} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 3 tab
+vboxuser    4586  0.0  1.0 634372 37848 ?        Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -parentBuildID 20260814105733 -prefsHandle 0:38793 -prefMapHandle 1:294104 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {df27f5da-86d0-43a3-90aa-c9cc790c3746} -parentPid 4354 -crashHelperPid 4461 -crashHelper 5 -crashReporter 6 -appDir /snap/firefox/8763/usr/lib/firefox/browser 4 rdd
+vboxuser    4630  0.0  0.3 1877140 13916 ?       Sl   08:49   0:00 /usr/bin/snap userd
+vboxuser    4790  0.1  2.7 2641908 97212 ?       Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:38913 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {e47c4de6-f375-4bd2-b739-d77e32bf830c} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 5 tab
+vboxuser    5095  0.1  3.1 6858524 108788 ?      Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49505 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {ce5433b0-feb8-4aa9-84a3-8365f4926829} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 6 tab
+vboxuser    5132  0.0  0.8 473684 30824 ?        Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -parentBuildID 20260814105733 -sandboxingKind 0 -prefsHandle 0:54511 -prefMapHandle 1:294104 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {1e6da6a5-17eb-405c-bb30-e586fb556606} -parentPid 4354 -crashHelperPid 4461 -crashHelper 5 -crashReporter 6 -appDir /snap/firefox/8763/usr/lib/firefox/browser 7 utility
+vboxuser    5139  4.6 16.4 7465004 573932 ?      Sl   08:49   0:16 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49505 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {c97b8bca-2421-4aae-8c82-e0cda2dec282} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 8 tab
+vboxuser    5142  0.1  2.7 2618852 94028 ?       Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49505 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {2246c833-ca7e-4ea5-aac6-2e4db5d45e35} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 9 tab
+vboxuser    5316  0.0  1.9 2597036 68576 ?       Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49505 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {8789a218-9293-44f2-bc1c-770638888966} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 10 tab
+vboxuser    5360  0.0  1.9 2597036 68276 ?       Sl   08:49   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49613 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {7d226221-8d30-4f2a-af5c-d5cec2d56e35} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 11 tab
+vboxuser    5413  0.0  2.1 2597036 73116 ?       Sl   08:50   0:00 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:49613 -prefMapHandle 1:294104 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {b5691b15-aee4-4c3d-a365-3cfb35729eec} -parentPid 4354 -crashHelperPid 4461 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 12 tab
+root        5440  0.0  0.0      0     0 ?        I    08:50   0:00 [kworker/3:3-cgroup_free]
+vboxuser    5653  2.4  7.0 2778964 246100 ?      Sl   08:52   0:04 ptyxis --new-window --working-directory /home/vboxuser/Desktop
+vboxuser    5668  0.0  0.2 239948  7948 ?        Ssl  08:52   0:00 /usr/libexec/ptyxis-agent --socket-fd=3 --rlimit-nofile=1024
+vboxuser    5708  0.0  0.1  11424  5804 pts/0    Ss   08:52   0:00 /usr/bin/bash
+vboxuser    5709  0.0  0.1  11424  5788 pts/1    Ss+  08:52   0:00 /usr/bin/bash
+vboxuser    5802  0.0  0.1  10136  4028 pts/0    S+   08:55   0:00 bash script4.sh
+vboxuser    5808  0.0  0.1  12636  4948 pts/0    R+   08:55   0:00 ps aux
+
+========== END OF REPORT ==========
