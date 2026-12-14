@@ -19,7 +19,7 @@ folder2="${path}/${folder2}"
 
 if [ -d "$folder1" ] ; then
 
-	echo "the ${folder} exist"
+	echo "the ${folder1} exist"
 else
 
 	mkdir -p "$folder1"
@@ -66,7 +66,7 @@ find . -name "*.txt"
 
 read -p "Enter file name: " filename
 
-result=$(find "$(pwd)" -type f -name "$filename")
+result=$(find "$(pwd)" -type f -name "$filename" -print -quit)
 
 if [ -n "$result" ]; then
     echo "File found:"
@@ -83,7 +83,7 @@ fi
 read -p "Enter file name: " filename
 read -p "Enter word to search: " word
 
-result=$(find "$(pwd)" -type f -name "$filename")
+result=$(find "$(pwd)" -type f -name "$filename" -print -quit)
 
 if [ -n "$result" ]; then
     echo "File found:"
@@ -154,7 +154,7 @@ cat names.txt
 
 echo -e "\n\n\n\-----------------------------after sort-----------------------------------------------------"
 
-grep -oE '[[:alpha:]]+' "$names.txt" | sort | uniq -c
+grep -oE '[[:alpha:]]+' "names.txt" | sort | uniq -c
 
 
 
