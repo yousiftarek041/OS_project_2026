@@ -10,19 +10,18 @@ Each folder holds the scripts written by one student.
 | `Youssef/` | `script1.sh` | File management: creating folders and files, copying, moving, renaming, printing relative and absolute paths |
 | `Youssef/` | `script2.sh` | Text search and pipes: `find`, `grep`, `sort`, `uniq`, building a report file |
 | `Abdelaziz/` | `script3.sh` | File permissions (`chmod`) and user information (`whoami`, `id`, `groups`) |
-| `Karim/` | `calculator.py`, `calculator.cpp`, `Calculator.java` | A command-line calculator written in three languages |
+| `Kareem/` | `script4.sh` | System information report written to a file and printed |
+| `Kareem/` | `script6.sh` | Menu program: word search inside files, system report, sorting text, copying, moving and deleting files |
 
-`book.txt` in the repository root is the sample text used by `script2.sh`
-(Alice's Adventures in Wonderland, from Project Gutenberg).
+`book.txt` is the sample text used by the search examples
+(Alice's Adventures in Wonderland, from Project Gutenberg). It appears both in
+the repository root and inside `Kareem/`.
 
 ## Requirements
 
-- Bash, plus the standard coreutils (`find`, `grep`, `sort`, `uniq`, `wc`, `head`, `tail`, `chmod`)
-- Python 3
-- A C++ compiler (`g++`)
-- A Java Development Kit (`javac` and `java`), version 8 or newer
-
-Nothing needs to be installed beyond these tools.
+- Bash, plus the standard coreutils (`find`, `grep`, `sort`, `uniq`, `wc`, `head`, `tail`, `chmod`, `df`, `free`, `ps`)
+- Nothing needs to be installed beyond these tools. Every script in this
+  repository is a shell script.
 
 ## How to run
 
@@ -63,53 +62,30 @@ Creates `folder_test/`, then asks for two permission codes such as `755` and
 applied. At the end it optionally prints `whoami`, `id`, `groups` and
 `/etc/passwd`.
 
-### Karim/calculator
-
-Python:
+### Kareem/script4.sh
 
 ```bash
-cd Karim
-python3 calculator.py
+cd Kareem
+bash script4.sh
 ```
 
-C++:
+Collects information about the machine (user, date, host, disk and memory
+usage, running processes), writes it to `system_report.txt` and prints the
+report.
+
+### Kareem/script6.sh
 
 ```bash
-cd Karim
-g++ -std=c++17 -Wall -Wextra calculator.cpp -o calculator
-./calculator
+cd Kareem
+bash script6.sh
 ```
 
-Java (the file name must match the class name, including the capital C):
-
-```bash
-cd Karim
-javac Calculator.java
-java Calculator
-```
-
-All three versions work the same way:
-
-- `1` addition, `2` subtraction, `3` multiplication, `4` division,
-  `5` remainder, `6` power, `0` exit.
-- The two operands are read and validated: anything that is not a number is
-  rejected and asked for again.
-- Division and remainder by zero are refused instead of crashing the program.
-- Decimal numbers are supported, and whole results are printed without a
-  trailing `.0` (for example `2.5 * 4 = 10`).
-
-Example session:
-
-```
-Choose an operation: 3
-First number : 2.5
-Second number: 4
-2.5 * 4 = 10
-```
+Shows a menu: search for a word inside a file, generate the system report,
+sort the lines of a text file, and copy, move or delete a file.
 
 ## Generated files
 
-Some files in this repository are produced by the scripts themselves
-(`report.txt`, `names.txt`, `Folder1/`, `folder_test/`, and the compiled
-`calculator` and `Calculator.class`). They can be deleted and recreated by
-running the scripts again.
+Some files here are produced by the scripts themselves and can be deleted and
+recreated at any time: `report.txt`, `names.txt`, `Folder1/` (from
+`script2.sh`), `folder_test/` (from `script3.sh`) and `Kareem/system_report.txt`
+(from `script4.sh`).
